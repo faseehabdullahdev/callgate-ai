@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="callgate-ai API preview showing quiet-hours block and PII redaction">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1AEBFF" />
+      <stop offset="100%" stop-color="#2B7FFF" />
+    </linearGradient>
+    <linearGradient id="win-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090F1D" />
+    </linearGradient>
+    <radialGradient id="top-glow" cx="50%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#2B7FFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="frame-clip">
+      <rect x="8" y="8" width="944" height="404" rx="14" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer window shadow/border -->
+  <rect x="4" y="4" width="952" height="412" rx="16" fill="#020617" />
+  <g clip-path="url(#frame-clip)">
+    <!-- Window background -->
+    <rect x="8" y="8" width="944" height="404" rx="14" fill="url(#win-bg)" />
+    <rect x="8" y="8" width="944" height="404" fill="url(#top-glow)" />
+
+    <!-- macOS title bar -->
+    <rect x="8" y="8" width="944" height="40" fill="#111827" />
+    <line x1="8" y1="48" x2="952" y2="48" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Traffic lights -->
+    <circle cx="30" cy="28" r="5.5" fill="#FF5F57" />
+    <circle cx="48" cy="28" r="5.5" fill="#FEBC2E" />
+    <circle cx="66" cy="28" r="5.5" fill="#28C840" />
+
+    <!-- Window title -->
+    <text
+      x="480"
+      y="32"
+      text-anchor="middle"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12"
+      fill="#94A3B8"
+    >callgate-ai sidecar · http://127.0.0.1:8082</text>
+
+    <!-- Fail-closed pill -->
+    <rect x="812" y="18" width="122" height="20" rx="10" fill="#0C2233" stroke="#1AEBFF" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="826" cy="28" r="3" fill="#1AEBFF" />
+    <text
+      x="836"
+      y="32"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="10"
+      font-weight="600"
+      fill="#1AEBFF"
+      letter-spacing="0.4"
+    >FAIL-CLOSED</text>
+
+    <!-- ================= LEFT CARD: POST /v1/check ================= -->
+    <rect x="26" y="68" width="442" height="324" rx="12" fill="#0B1221" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="26" y="68" width="442" height="2.5" fill="url(#accent)" opacity="0.85" />
+
+    <!-- Left card header -->
+    <rect x="44" y="84" width="46" height="22" rx="5" fill="#132A4A" stroke="#2B7FFF" stroke-opacity="0.6" stroke-width="1" />
+    <text
+      x="67"
+      y="99"
+      text-anchor="middle"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11"
+      font-weight="700"
+      fill="#60A5FA"
+    >POST</text>
+    <text
+      x="100"
+      y="99"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="13.5"
+      font-weight="700"
+      fill="#E2E8F0"
+    >/v1/check</text>
+
+    <!-- Status badge BLOCKED -->
+    <rect x="348" y="84" width="102" height="22" rx="11" fill="#3B1219" stroke="#F87171" stroke-opacity="0.65" stroke-width="1" />
+    <circle cx="362" cy="95" r="3" fill="#F87171" />
+    <text
+      x="372"
+      y="99"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="10.5"
+      font-weight="700"
+      fill="#FCA5A5"
+    >BLOCKED</text>
+
+    <line x1="44" y1="118" x2="450" y2="118" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Left JSON content -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <text x="44" y="142" fill="#64748B">{</text>
+
+      <text x="58" y="164"><tspan fill="#7DD3FC">"allowed"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FB7185" font-weight="600">false</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="186"><tspan fill="#7DD3FC">"status"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FCA5A5" font-weight="700">"BLOCKED"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="208"><tspan fill="#7DD3FC">"masked_phone"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#1AEBFF">"+1415***2671"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="230"><tspan fill="#7DD3FC">"channel"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#A5F3FC">"voice"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="252"><tspan fill="#7DD3FC">"rule_triggered"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FCD34D" font-weight="700">"QUIET_HOURS"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="274"><tspan fill="#7DD3FC">"recipient_timezone"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#C4B5FD">"America/Los_Angeles"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="296"><tspan fill="#7DD3FC">"recipient_local_time"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">"2026-01-15T06:14-08:00"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="58" y="318"><tspan fill="#7DD3FC">"attempts_in_window"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">0</tspan></text>
+
+      <text x="44" y="340" fill="#64748B">}</text>
+    </g>
+
+    <!-- Left footer metadata chip -->
+    <rect x="44" y="352" width="406" height="28" rx="6" fill="#111C30" stroke="#1E293B" stroke-width="1" />
+    <text
+      x="247"
+      y="370"
+      text-anchor="middle"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="10.5"
+      fill="#FCD34D"
+    >America/Los_Angeles (06:14 PST) · Window 08:00–21:00</text>
+
+    <!-- ================= RIGHT CARD: POST /v1/scrub ================= -->
+    <rect x="492" y="68" width="442" height="324" rx="12" fill="#0B1221" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="492" y="68" width="442" height="2.5" fill="url(#accent)" opacity="0.85" />
+
+    <!-- Right card header -->
+    <rect x="510" y="84" width="46" height="22" rx="5" fill="#132A4A" stroke="#2B7FFF" stroke-opacity="0.6" stroke-width="1" />
+    <text
+      x="533"
+      y="99"
+      text-anchor="middle"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11"
+      font-weight="700"
+      fill="#60A5FA"
+    >POST</text>
+    <text
+      x="566"
+      y="99"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="13.5"
+      font-weight="700"
+      fill="#E2E8F0"
+    >/v1/scrub</text>
+
+    <!-- Status badge REDACTED -->
+    <rect x="794" y="84" width="122" height="22" rx="11" fill="#0C2A36" stroke="#1AEBFF" stroke-opacity="0.6" stroke-width="1" />
+    <circle cx="808" cy="95" r="3" fill="#1AEBFF" />
+    <text
+      x="818"
+      y="99"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="10.5"
+      font-weight="700"
+      fill="#67E8F9"
+    >3 REDACTED</text>
+
+    <line x1="510" y1="118" x2="916" y2="118" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Right JSON content -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <text x="510" y="142" fill="#64748B">{</text>
+
+      <text x="524" y="164"><tspan fill="#7DD3FC">"scrubbed_text"</tspan><tspan fill="#94A3B8">: </tspan></text>
+      <text x="540" y="188"><tspan fill="#E2E8F0">"SSN: </tspan><tspan fill="#1AEBFF" font-weight="700">[REDACTED_SSN]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+      <text x="540" y="212"><tspan fill="#E2E8F0"> card: </tspan><tspan fill="#1AEBFF" font-weight="700">[REDACTED_CREDIT_CARD]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+      <text x="540" y="236"><tspan fill="#E2E8F0"> aba: </tspan><tspan fill="#1AEBFF" font-weight="700">[REDACTED_ROUTING_NUMBER]</tspan><tspan fill="#E2E8F0">"</tspan><tspan fill="#64748B">,</tspan></text>
+
+      <text x="524" y="264"><tspan fill="#7DD3FC">"redaction_count"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC" font-weight="700">3</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="524" y="288"><tspan fill="#7DD3FC">"pii_types_found"</tspan><tspan fill="#94A3B8">: [</tspan></text>
+      <text x="540" y="310"><tspan fill="#C4B5FD">"CREDIT_CARD"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"ROUTING_NUMBER"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"SSN"</tspan></text>
+      <text x="524" y="330" fill="#94A3B8">]</text>
+
+      <text x="510" y="346" fill="#64748B">}</text>
+    </g>
+
+    <!-- Right footer verification pills -->
+    <rect x="510" y="352" width="128" height="28" rx="6" fill="#0F1F2E" stroke="#1E3A5F" stroke-width="1" />
+    <text x="574" y="370" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#67E8F9">SSA Rules ✓</text>
+
+    <rect x="649" y="352" width="128" height="28" rx="6" fill="#0F1F2E" stroke="#1E3A5F" stroke-width="1" />
+    <text x="713" y="370" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#67E8F9">Luhn Check ✓</text>
+
+    <rect x="788" y="352" width="128" height="28" rx="6" fill="#0F1F2E" stroke="#1E3A5F" stroke-width="1" />
+    <text x="852" y="370" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#67E8F9">ABA Routing ✓</text>
+  </g>
+
+  <!-- Crisp outer window border -->
+  <rect x="8" y="8" width="944" height="404" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
+</svg>

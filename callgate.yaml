@@ -1,0 +1,21 @@
+# CallGate AI - Default Deterministic Compliance Policy
+version: "1.0"
+database_path: "callgate.db"
+fail_closed: true
+
+quiet_hours:
+  enabled: true
+  start_time: "08:00"
+  end_time: "21:00"
+  default_region: "US"
+  fallback_timezone: null
+
+frequency_cap:
+  enabled: true
+  max_attempts: 3
+  window_hours: 24
+
+scrubbers:
+  ssn: true
+  credit_card: true
+  routing_number: true
